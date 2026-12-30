@@ -82,17 +82,10 @@ obtenerResumen(): devuelve todos los resultados del cálculo.
 
 Estructura del proyecto
 
-calculadora_prestamos/
-│
-├── index.php
-│
-├── clases/
-│   └── Prestamo.php
-│
-├── css/
-│   └── estilos.css
-│
-└── README.md
+calculadora_prestamos/index.php
+clases/ Prestamo.php
+css/estilos.css
+README.md
 
 Instalación local
 
